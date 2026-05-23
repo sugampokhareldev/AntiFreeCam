@@ -1,0 +1,49 @@
+name: AntiFreeCam
+version: 1.0.0
+main: com.sugam.antifreecam.AntiFreeCamPlugin
+api-version: "1.21"
+description: >
+  Packet-level anti-freecam, anti-ESP, and anti-X-Ray protection for Paper 1.21+.
+  Masks chunk sections, entities, and player data outside the configured Y window
+  before they ever reach the client. Includes mod detection and admin tooling.
+author: sugam
+website: https://github.com/sugampokhareldev/AntiFreeCam
+
+depend:
+  - packetevents
+
+softdepend:
+  - LuckPerms
+
+commands:
+  antiesp:
+    description: AntiFreeCam admin commands.
+    usage: /antiesp <info|reload|bypass|xray|brand|probe|stats|debug>
+    permission: antiesp.use
+    aliases: [antifreecam, afc]
+
+permissions:
+  antiesp.use:
+    description: Access to /antiesp command.
+    default: op
+  antiesp.bypass:
+    description: Bypasses all Y-window masking (for admins / builders).
+    default: op
+  antiesp.reload:
+    description: Reloads the plugin config without a server restart.
+    default: op
+  antiesp.xray:
+    description: Opens the anti-X-Ray configuration GUI.
+    default: op
+  antiesp.brand:
+    description: View client brand and mod channels of a player.
+    default: op
+  antiesp.probe:
+    description: Manually trigger mod detection scan on a player.
+    default: op
+  antiesp.notify:
+    description: Receives in-game mod-detection alerts.
+    default: op
+  antiesp.probe.bypass:
+    description: Bypasses mod detection on join.
+    default: false

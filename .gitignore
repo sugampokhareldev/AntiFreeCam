@@ -1,0 +1,60 @@
+# Maven build output
+target/
+*.jar
+!libs/*.jar
+build/
+out/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.classpath
+.project
+.settings/
+.factorypath
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# NetBeans
+nbproject/
+nbactions.xml
+nb-configuration.xml
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.orig
+*.tmp
+*~
+
+# Internal dev notes (not for public repo)
+deep-research-report.md
+notes.md
+TODO.md
+
+# Local config / secrets
+.env
+secrets.yml
+
+# Server testing artifacts
+run/
+server/
+*.world/
+world*/

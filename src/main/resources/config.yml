@@ -1,0 +1,145 @@
+view-limit:
+
+  # SURFACE (playerY >= underground-y-threshold) — fixed absolute band
+  max-visible-y: 320
+  min-visible-y: 62
+
+  # UNDERGROUND (playerY < underground-y-threshold) — relative window
+  # Player sees y-below blocks below them, y-above-underground blocks above.
+  # Re-mask triggers on 8-block vertical movement, so values >= 12 feel natural.
+  underground-y-threshold: 60
+  y-below: 16
+  y-above-underground: 14
+
+  # SURFACE horizontal range (blocks). Match to view-distance * 16. -1 = disabled.
+  # Surface freecam isn't a security risk — keep this loose for clean horizon.
+  x-range: 128
+  z-range: 128
+
+  # UNDERGROUND horizontal range (blocks). Much tighter — underground players
+  # can't see past cave walls anyway, so this hides distant bases/ores from
+  # freecam without affecting normal play. -1 = inherit from x-range/z-range.
+  underground-x-range: 48
+  underground-z-range: 48
+
+  # Fake-cave illusion: fill masked underground sections with stone carved by
+  # fake cave tunnels (noise-based). Freecam viewers see plausible cave terrain
+  # instead of solid stone walls or void. ONLY applies underground — surface
+  # chunks render normally regardless of this setting.
+  fake-cave: false
+
+  # Entity & player ESP protection
+  entity-esp: true
+  player-esp: true
+
+  # Max horizontal distance (blocks) before entities are hidden. 0 = disabled.
+  entity-esp-radius: 48
+
+  # Skip decorative/harmless entities from ESP hiding
+  entity-esp-whitelist-decorative: true
+
+  # Zero out light data in masked sections
+  light-masking: true
+
+  # Sections (16-block cubes) around the player exempt from masking.
+  # 1 = recommended safety buffer for fast falls/dives. 0 = maximum security (some flicker).
+  proximity-sections: 1
+
+  # Max Y delta per move event before treating as freecam (0 = disabled)
+  max-y-per-move-event: 8
+
+  # Use sky-light to detect underground near the threshold
+  use-sky-light-detection: true
+  sky-light-margin: 20
+
+  # Auto-bypass
+  auto-bypass-ops: true
+  auto-bypass-spectators: true
+  bypass-permission: "antiesp.bypass"
+
+  # Per-group overrides (LuckPerms). Uncomment as needed.
+  # groups:
+  #   vip:
+  #     max-visible-y: 320
+  #     min-visible-y: -48
+  #     y-below: 35
+  #     y-above-underground: 25
+
+  # Per-world overrides. Omit a world to use globals.
+  # worlds:
+  #   world_nether:
+  #     max-visible-y: 128
+  #     min-visible-y: 0
+
+# Worlds that skip ALL masking. Nether/End are always skipped.
+disabled-worlds: []
+
+transitions:
+  dead-zone-ms: 100
+  lookahead-ticks: 10
+  blend-enabled: true
+  blend-duration-ms: 2000
+
+resend:
+  # Chunks re-sent per player per tick. Auto-halved when TPS < 19.
+  max-chunks-per-tick: 32
+
+xray:
+  enabled: true
+
+  # Blocks to obfuscate. Use Bukkit Material names.
+  hidden-blocks:
+    - DIAMOND_ORE
+    - DEEPSLATE_DIAMOND_ORE
+    - EMERALD_ORE
+    - DEEPSLATE_EMERALD_ORE
+    - GOLD_ORE
+    - DEEPSLATE_GOLD_ORE
+    - IRON_ORE
+    - DEEPSLATE_IRON_ORE
+    - COAL_ORE
+    - DEEPSLATE_COAL_ORE
+    - COPPER_ORE
+    - DEEPSLATE_COPPER_ORE
+    - LAPIS_ORE
+    - DEEPSLATE_LAPIS_ORE
+    - REDSTONE_ORE
+    - DEEPSLATE_REDSTONE_ORE
+    - NETHER_GOLD_ORE
+    - NETHER_QUARTZ_ORE
+    - ANCIENT_DEBRIS
+    - CHEST
+    - TRAPPED_CHEST
+    - BARREL
+    - ENDER_CHEST
+    - SHULKER_BOX
+
+debug:
+  enabled: false
+  log-window-updates: true
+  log-chunk-masking: false
+  log-transitions: true
+  log-entity-esp: false
+  log-mod-detection: true
+  log-chunk-reveal: false
+  log-nms: true
+
+mod-detection:
+  enabled: true
+  auto-kick: false
+  kick-message: "&cYou have been kicked for using a restricted client."
+  alert-format: "&c⚠ AntiFreeCam &7» &e{player} &7flagged &8| &fchannel: &c{channel}"
+  discord-webhook: ""
+  webhook-cooldown-seconds: 30
+
+  known-channels:
+    - "meteor-client"
+    - "wurst"
+    - "future"
+    - "wdl|"
+    - "freecam"
+    - "cheatbreaker"
+    - "inertia"
+    - "baritone"
+    - "impact"
+    - "xaero"
