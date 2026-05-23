@@ -1,12 +1,40 @@
-# AntiFreeCam
+<p align="center">
+  <img src="Public/Images/logo.png" alt="AntiFreeCam Logo" width="200"/>
+</p>
 
-**Packet-level anti-freecam, anti-ESP, anti-X-Ray, and mod-detection plugin for Paper 1.21+ servers.**
+<h1 align="center">AntiFreeCam</h1>
+
+<p align="center">
+  <strong>Packet-level anti-freecam, anti-ESP, anti-X-Ray, and mod-detection plugin for Paper 1.21+ servers.</strong>
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"/></a>
+  <a href="https://papermc.io"><img src="https://img.shields.io/badge/Paper-1.21+-blue.svg" alt="Paper"/></a>
+  <a href="https://adoptium.net"><img src="https://img.shields.io/badge/Java-21+-orange.svg" alt="Java"/></a>
+  <a href="https://discord.gg/YJnufqBADF"><img src="https://img.shields.io/badge/Discord-Join-5865F2.svg" alt="Discord"/></a>
+</p>
+
+![AntiFreeCam Hero](Public/Images/hero-image.png)
 
 AntiFreeCam intercepts outgoing chunk and entity packets at the network layer, masking everything the player can't legitimately see *before* it reaches the client. Freecam mods, X-Ray clients, ESP mods, and ore-finder utilities all stop working — they have no data to draw with.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Paper](https://img.shields.io/badge/Paper-1.21+-blue.svg)](https://papermc.io)
-[![Java](https://img.shields.io/badge/Java-21+-orange.svg)](https://adoptium.net)
+---
+
+## 🎬 Before vs After
+
+See the difference AntiFreeCam makes when a freecam cheater tries to peek through walls:
+
+<table>
+  <tr>
+    <td align="center"><strong>❌ Before — Cheater sees everything</strong></td>
+    <td align="center"><strong>✅ After — Cheater sees nothing useful</strong></td>
+  </tr>
+  <tr>
+    <td><img src="Public/Images/before.png" alt="Before AntiFreeCam"/></td>
+    <td><img src="Public/Images/after.png" alt="After AntiFreeCam"/></td>
+  </tr>
+</table>
 
 ---
 
@@ -53,15 +81,25 @@ AntiFreeCam intercepts outgoing chunk and entity packets at the network layer, m
 
 ## 📸 Screenshots
 
-> *(Add your own screenshots here — replace these paths once uploaded)*
+### Surface view — identical to vanilla
+*Players above ground see the world exactly as Minecraft intended. No masking artifacts, no missing terrain.*
 
-| | |
-|---|---|
-| **Surface view** — identical to vanilla | `C:\Users\sanud\OneDrive\Desktop\AntiFreeCam by sugam\Public\Images\surface-view.png` |
-| **Underground player view** — normal cave | `C:\Users\sanud\OneDrive\Desktop\AntiFreeCam by sugam\Public\Images\underground-player view.png` |
-| **Underground freecam view** — masked / fake caves | `C:\Users\sanud\OneDrive\Desktop\AntiFreeCam by sugam\Public\Images\after.png` |
-| **X-Ray config GUI** | `C:\Users\sanud\OneDrive\Desktop\AntiFreeCam by sugam\Public\Images\Xray-gui.png` |
-| **Stats GUI** | `C:\Users\sanud\OneDrive\Desktop\AntiFreeCam by sugam\Public\Images\status-gui.png` |
+![Surface View](Public/Images/surface-view.png)
+
+### Underground player view — normal cave experience
+*Legitimate underground players see caves naturally — torches light their surroundings, walls render correctly.*
+
+![Underground Player View](Public/Images/underground-player%20view.png)
+
+### X-Ray config GUI — `/antiesp xray`
+*Toggle which ore and container blocks should be obfuscated client-side. Changes apply instantly.*
+
+![X-Ray Config GUI](Public/Images/Xray-gui.png)
+
+### Stats GUI — `/antiesp stats`
+*Live plugin statistics: active players, chunks masked per second, mod-detection flags, performance metrics.*
+
+![Stats GUI](Public/Images/status-gui.png)
 
 ---
 
