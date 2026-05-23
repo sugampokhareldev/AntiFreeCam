@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\sanud\\\\OneDrive\\\\Desktop\\\\AntiFreeCam by sugam\\\\src\" -Recurse -File | ForEach-Object { $_.FullName })",
-      "PowerShell(Add-Type -AssemblyName System.IO.Compression.FileSystem; $zip = [System.IO.Compression.ZipFile]::OpenRead\\(\"C:\\\\Users\\\\sanud\\\\.m2\\\\repository\\\\com\\\\github\\\\retrooper\\\\packetevents-api\\\\2.12.1\\\\packetevents-api-2.12.1.jar\"\\); $entry = $zip.GetEntry\\(\"com/github/retrooper/packetevents/protocol/world/chunk/TileEntity.class\"\\); $stream = $entry.Open\\(\\); $ms = New-Object System.IO.MemoryStream; $stream.CopyTo\\($ms\\); $content = [System.Text.Encoding]::UTF8.GetString\\($ms.ToArray\\(\\)\\); $ms.Dispose\\(\\); $stream.Close\\(\\); $zip.Dispose\\(\\); \\($content -split '[^\\\\x20-\\\\x7E]+' | Where-Object { $_.Length -gt 2 }\\) -join \"`n\")"
-    ]
-  }
-}
