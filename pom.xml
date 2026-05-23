@@ -35,11 +35,11 @@
     </repositories>
 
     <dependencies>
-        <!-- Paper API 1.21.x -->
+        <!-- Paper API — compile against latest 26.1.2 stable, runtime compatible with 1.21 – 26.1.2 -->
         <dependency>
             <groupId>io.papermc.paper</groupId>
             <artifactId>paper-api</artifactId>
-            <version>1.21.4-R0.1-SNAPSHOT</version>
+            <version>26.1.2.build.65-stable</version>
             <scope>provided</scope>
         </dependency>
 

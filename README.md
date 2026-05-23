@@ -5,12 +5,12 @@
 <h1 align="center">AntiFreeCam</h1>
 
 <p align="center">
-  <strong>Packet-level anti-freecam, anti-ESP, anti-X-Ray, and mod-detection plugin for Paper 1.21+ servers.</strong>
+  <strong>Packet-level anti-freecam, anti-ESP, anti-X-Ray, and mod-detection plugin for Paper 1.21 – 26.1.2 (latest) servers.</strong>
 </p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"/></a>
-  <a href="https://papermc.io"><img src="https://img.shields.io/badge/Paper-1.21+-blue.svg" alt="Paper"/></a>
+  <a href="https://papermc.io"><img src="https://img.shields.io/badge/Paper-1.21%20--%2026.1.2-blue.svg" alt="Paper"/></a>
   <a href="https://adoptium.net"><img src="https://img.shields.io/badge/Java-21+-orange.svg" alt="Java"/></a>
   <a href="https://discord.gg/YJnufqBADF"><img src="https://img.shields.io/badge/Discord-Join-5865F2.svg" alt="Discord"/></a>
 </p>
@@ -61,10 +61,26 @@ See the difference AntiFreeCam makes when a freecam cheater tries to peek throug
 
 | Requirement | Version |
 |---|---|
-| Paper | 1.21+ |
+| Paper | 1.21 – 26.1.2 (latest) |
 | Java | 21+ |
 | [PacketEvents](https://www.spigotmc.org/resources/packetevents-api.80279/) | 2.12.1+ (required) |
 | [LuckPerms](https://luckperms.net/) | 5.4+ (optional, for per-group limits) |
+
+### 🆕 About Minecraft's new version numbering
+
+Starting in 2026, Mojang [changed the Minecraft version scheme](https://www.minecraft.net/en-us/article/minecraft-new-version-numbering-system) — versions now use a year prefix (e.g., `26.1.2`) instead of the legacy `1.21.x` format. AntiFreeCam supports **both naming systems** seamlessly:
+
+| Old format (legacy) | New format (2026+) | Supported |
+|---|---|---|
+| `1.21` (Tricky Trials, June 2024) | — | ✅ |
+| `1.21.1` – `1.21.4` | — | ✅ |
+| `1.21.5` (Spring to Life) | — | ✅ |
+| `1.21.6` (Chase the Skies) | — | ✅ |
+| `1.21.7` (The Copper Age) | — | ✅ |
+| `1.21.8` (Mounts of Mayhem) | — | ✅ |
+| — | `26.1.x` (latest stable) | ✅ |
+
+> Compiled against Paper `26.1.2.build.65-stable`. Runtime-compatible with every release in the range above.
 
 ---
 

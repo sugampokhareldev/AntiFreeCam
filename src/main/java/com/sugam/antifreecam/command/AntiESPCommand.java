@@ -41,7 +41,7 @@ public class AntiESPCommand implements CommandExecutor, TabCompleter {
         String version = plugin.getDescription().getVersion();
         sender.sendMessage("§6╔═══ §eAntiFreeCam §7v" + version + " §6═══════════════");
         sender.sendMessage("§6║ §7Author:  §fsugam");
-        sender.sendMessage("§6║ §7Paper:   §f1.21+");
+        sender.sendMessage("§6║ §7Paper:   §f1.21 - 26.1.2 (latest)");
         sender.sendMessage("§6║");
         sender.sendMessage("§6║ §7Packet-level anti-freecam, anti-ESP,");
         sender.sendMessage("§6║ §7anti-X-Ray and mod-detection plugin.");

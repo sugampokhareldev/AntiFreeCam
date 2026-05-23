@@ -3,7 +3,7 @@ version: 1.0.0
 main: com.sugam.antifreecam.AntiFreeCamPlugin
 api-version: "1.21"
 description: >
-  Packet-level anti-freecam, anti-ESP, and anti-X-Ray protection for Paper 1.21+.
+  Packet-level anti-freecam, anti-ESP, and anti-X-Ray protection for Paper 1.21 – 26.1.2 (latest).
   Masks chunk sections, entities, and player data outside the configured Y window
   before they ever reach the client. Includes mod detection and admin tooling.
 author: sugam

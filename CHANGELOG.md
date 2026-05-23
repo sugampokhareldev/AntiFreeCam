@@ -11,6 +11,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Initial public release
 
+**Supported Minecraft versions:** Paper 1.21 – 26.1.2 (latest)
+
 #### Added — Core protection
 - **Packet-level chunk masking** — intercepts outgoing `CHUNK_DATA` packets via PacketEvents and rewrites sections outside the player's view window before they reach the client.
 - **Surface / underground dual-mode** — automatic mode switch based on player Y, sky-light detection, and configurable threshold.
